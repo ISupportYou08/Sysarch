@@ -1,0 +1,314 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 40px 36px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.card-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.card-header .logo {
+    width: 64px;
+    height: 64px;
+    background: linear-gradient(135deg, #0f3460, #1a1a2e);
+    border-radius: 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+
+.card-header .logo span {
+    color: #fff;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.card-header h1 {
+    font-size: 22px;
+    color: #1a1a2e;
+    font-weight: 700;
+}
+
+.card-header p {
+    color: #6b7280;
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 6px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1.5px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    outline: none;
+    background: #f9fafb;
+}
+
+.form-group input:focus {
+    border-color: #0f3460;
+    box-shadow: 0 0 0 3px rgba(15, 52, 96, 0.1);
+    background: #fff;
+}
+
+.form-group .input-wrapper {
+    position: relative;
+}
+
+.form-group .toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #9ca3af;
+    font-size: 18px;
+    padding: 4px;
+}
+
+.form-group .toggle-password:hover {
+    color: #374151;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.form-row .remember-me {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.form-row .remember-me input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #0f3460;
+    cursor: pointer;
+}
+
+.form-row .remember-me label {
+    font-size: 13px;
+    color: #374151;
+    cursor: pointer;
+    user-select: none;
+}
+
+.form-row .forgot-link {
+    font-size: 13px;
+    color: #0f3460;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.form-row .forgot-link:hover {
+    text-decoration: underline;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #0f3460, #1a1a2e);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #1a1a2e, #0f3460);
+}
+
+.btn-primary:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.alert {
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 20px;
+    display: none;
+}
+
+.alert-danger {
+    background: #fef2f2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+    display: block;
+}
+
+.alert-success {
+    background: #f0fdf4;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+    display: block;
+}
+
+.alert-info {
+    background: #eff6ff;
+    color: #1e40af;
+    border: 1px solid #bfdbfe;
+    display: block;
+}
+
+.card-footer {
+    text-align: center;
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid #e5e7eb;
+}
+
+.card-footer p {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.card-footer a {
+    color: #0f3460;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.card-footer a:hover {
+    text-decoration: underline;
+}
+
+.spinner {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top-color: #fff;
+    animation: spin 0.6s linear infinite;
+    vertical-align: middle;
+    margin-right: 6px;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.password-strength {
+    margin-top: 8px;
+}
+
+.password-strength .bar {
+    height: 4px;
+    border-radius: 2px;
+    background: #e5e7eb;
+    overflow: hidden;
+}
+
+.password-strength .bar-fill {
+    height: 100%;
+    width: 0;
+    border-radius: 2px;
+    transition: width 0.3s, background 0.3s;
+}
+
+.password-strength .bar-fill.weak { width: 33%; background: #ef4444; }
+.password-strength .bar-fill.medium { width: 66%; background: #f59e0b; }
+.password-strength .bar-fill.strong { width: 100%; background: #22c55e; }
+
+.password-strength .label {
+    font-size: 11px;
+    color: #6b7280;
+    margin-top: 4px;
+}
+
+.password-requirements {
+    font-size: 12px;
+    color: #6b7280;
+    margin-top: 8px;
+    list-style: none;
+}
+
+.password-requirements li {
+    margin-bottom: 3px;
+    padding-left: 16px;
+    position: relative;
+}
+
+.password-requirements li::before {
+    content: '✗';
+    position: absolute;
+    left: 0;
+    color: #ef4444;
+    font-size: 11px;
+}
+
+.password-requirements li.met {
+    color: #166534;
+}
+
+.password-requirements li.met::before {
+    content: '✓';
+    color: #22c55e;
+}
+
+@media (max-width: 480px) {
+    .card {
+        padding: 28px 24px;
+    }
+
+    .card-header h1 {
+        font-size: 20px;
+    }
+}
